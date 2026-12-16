@@ -1,0 +1,11 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}
+body{@apply bg-cream font-body text-maroon antialiased}
+h1,h2,h3,h4{@apply font-display}
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold transition hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red}
+.btn-red{@apply btn bg-red text-white shadow-lg shadow-red/20 hover:bg-red-dark}
+.btn-line{@apply btn border-2 border-maroon/20 text-maroon hover:border-red hover:text-red}
+.wrap{@apply mx-auto w-full max-w-7xl px-5 md:px-8}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.marquee-track{display:flex;width:max-content;animation:marquee 30s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

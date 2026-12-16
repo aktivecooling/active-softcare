@@ -1,0 +1,2 @@
+import {Helmet} from 'react-helmet-async'; import FAQAccordion from '../components/FAQAccordion'; import PageHeader from '../components/PageHeader'; import {faqs} from '../data/faqs'
+export default function FAQ(){return <><PageHeader title="Frequently Asked Questions" sub="Quick answers about our tissue products." cat="napkins"/><div className="wrap max-w-3xl py-14"><Helmet><title>FAQ | AKTIVE SoftCare</title><meta name="description" content="Frequently asked questions."/></Helmet><FAQAccordion items={faqs}/></div></>}
